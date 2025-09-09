@@ -24,7 +24,7 @@ Postman Collection with test cases
 
 ## ⚙️ Setup Instructions
 1. Clone Repository
-git clone <your-repo-url>
+git clone (https://github.com/Vish-bit/RESTful-APIs.git)
 cd ship-api
 
 2. Install Dependencies
